@@ -1,0 +1,72 @@
+.glass-panel {
+  background: var(--panel-bg);
+  border: 1.5px solid var(--border-soft);
+  border-radius: 14px;
+  box-shadow: var(--panel-shadow);
+  padding: var(--space-md);
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.glass-panel--interactive:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* tone variants: background color/theme (medium/default panels only) */
+.glass-panel--muted {
+  background: var(--panel-bg-muted);
+}
+
+.glass-panel--accent {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+/* small panels: fully transparent, pink theme on hover */
+.glass-panel--sm {
+  background: rgba(255, 255, 255, 0);
+  box-shadow: none;
+  padding: var(--space-sm);
+  border-color: var(--border-soft);
+}
+.glass-panel--sm h2 {
+  font-size: 20px;
+}
+.glass-panel--sm h3 {
+  font-size: 16px;
+}
+.glass-panel--sm p {
+  font-size: 14px;
+}
+.glass-panel--sm:hover {
+  background: var(--pink-soft);
+  border-color: var(--pink);
+  transform: translateY(-2px);
+}
+
+/* large panels: fully transparent, border only, model visible through it */
+.glass-panel--lg {
+  background: rgba(255, 255, 255, 0);
+  box-shadow: none;
+  padding: var(--space-lg);
+  border-color: var(--border);
+}
+.glass-panel--lg h1 {
+  font-size: 64px;
+}
+.glass-panel--lg h2 {
+  font-size: 40px;
+}
+.glass-panel--lg p {
+  font-size: 20px;
+}
+
+.glass-grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.glass-grid--sm {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}

@@ -1,0 +1,84 @@
+:root {
+  --bg: #f7f7f8;
+  --text: #16171d;
+  --text-muted: #55565f;
+  --border: rgba(20, 20, 20, 0.7);
+  --border-soft: rgba(20, 20, 20, 0.35);
+  --accent: #aa3bff;
+  --accent-soft: rgba(170, 59, 255, 0.15);
+
+  --panel-bg: #ffffff;
+  --panel-bg-muted: #f0f0f2;
+  --panel-shadow: 0 10px 30px -12px rgba(20, 20, 20, 0.18);
+  --green: #00c48c;
+  --pink-soft: rgba(255, 60, 140, 0.14);
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 0 0 24px;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+  }
+}
+h2 {
+  font-size: 32px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 16px;
+  @media (max-width: 1024px) {
+    font-size: 24px;
+  }
+}
+h3 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+p {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+}
+
+a {
+  color: inherit;
+}
